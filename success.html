@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yay</title>
+  <style>
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#ffbbcf;
+      font-family: "SN Pro", sans-serif;
+      font-optical-sizing: auto; /* 있으면 좋음 */
+    }
+    .card{
+      width: 600px;
+      max-width: 92vw;
+      background:#fff;
+      padding: 34px 28px 34px;
+      text-align:center;
+      border-radius: 30px;
+    }
+    .title{
+      margin:0 0 14px;
+      font-size: 26px;
+      font-weight: 500;
+    }
+    .msg{
+      margin:0 0 18px;
+      font-size: 22px;
+      font-weight: 500;
+    }
+    .gifbox{
+      width: 380px;
+      max-width: 88%;
+      height: 190px;
+      background: none;
+      margin: 0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .gifbox img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      display:block;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="title"><span id="name">Kyungseop</span>, you are my valentine❤️</div>
+    <div class="msg">Nyong ha ha ha</div>
+
+    <div class="gifbox">
+    <img src="nyong.gif" alt="gif">
+  </div>
+
+    </div>
+  </div>
+
+  <script>
+    const DISPLAY_NAME = "Kyungseop";
+    document.getElementById("name").textContent = DISPLAY_NAME;
+  </script>
+</body>
+</html>
